@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm John Efraim Ginting 👋
 
-<!--
-**jhnefrmg/jhnefrmg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Informatics Student · 3D Artist · Visual Designer**
 
-Here are some ideas to get you started:
+I enjoy turning ideas into visual experiences through 3D modeling, graphic design, and UI/UX. I also explore software development and interactive projects, combining creativity with technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+
+- 🎓 Informatics student at **Universitas Mandiri Bina Prestasi**, Medan, Indonesia.
+- 🎨 Interested in **3D Modeling, Graphic Design, and UI/UX Design**.
+- 💻 Exploring web development and game development.
+- 🏆 1st Place — 3D Modeling, Regional Student Skills Competition (LKS), 2022.
+
+### Tools & Technologies
+
+**3D & Creative**  
+Blender · Autodesk Maya · ZBrush · Adobe Illustrator · CorelDRAW · Canva · CapCut
+
+**Development**  
+Java · PHP · Laravel · JavaScript · React · MySQL
+
+### Connect
+
+- **Portfolio:** [View my portfolio](https://bit.ly/portfolio-jhnefrmg)
+- **Email:** [jhnefrmg@gmail.com](mailto:jhnefrmg@gmail.com)
+- **GitHub:** [@jhnefrmg](https://github.com/jhnefrmg)
+
+---
+
+<sub>Always learning, creating, and building.</sub>
